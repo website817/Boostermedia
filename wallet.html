@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wallet | Hezron Panel</title>
+<meta name="description" content="Top up with M-Pesa.">
+<meta name="theme-color" content="#12201a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="wallet" data-auth="user">
+<header id="nav" class="nav"></header>
+<div id="banner" class="banner" hidden></div>
+<main class="wrap">
+<h1>Wallet</h1>
+<div class="stack">
+<div class="card stat"><span class="muted">Available balance</span><strong id="bal"></strong></div>
+<form id="f" class="card form">
+<h2>Top up with M-Pesa</h2>
+<label>M-Pesa phone number<input id="phone" name="phone" type="tel" required placeholder="0712345678"></label>
+<label>Amount (KES)<input id="amount" name="amount" type="number" min="10" max="150000" step="1" required></label>
+<button class="btn" type="submit">Send M-Pesa prompt</button>
+<p id="status" class="muted" role="status"></p>
+</form>
+<section><h2>Transactions</h2><div id="tx"></div></section>
+</div>
+</main>
+<footer class="foot">Payments by M-Pesa. Need help? Open a ticket from the Support page.</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

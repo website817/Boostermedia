@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | Hezron Panel</title>
+<meta name="description" content="Your account overview.">
+<meta name="theme-color" content="#12201a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dashboard" data-auth="user">
+<header id="nav" class="nav"></header>
+<div id="banner" class="banner" hidden></div>
+<main class="wrap">
+<h1 id="hello">Dashboard</h1>
+<div class="stack">
+<div id="stats" class="grid"></div>
+<div class="row"><a class="btn" href="wallet.html">Top up wallet</a><a class="btn alt" href="services.html">New order</a></div>
+<section><h2>Recent orders</h2><div id="recent"></div></section>
+</div>
+</main>
+<footer class="foot">Payments by M-Pesa. Need help? Open a ticket from the Support page.</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services | Hezron Panel</title>
+<meta name="description" content="Browse and order services.">
+<meta name="theme-color" content="#12201a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="services" data-auth="none">
+<header id="nav" class="nav"></header>
+<div id="banner" class="banner" hidden></div>
+<main class="wrap">
+<h1>Services</h1>
+<div id="chips" class="chips"></div>
+<div id="list" class="grid"></div>
+<dialog id="dlg">
+<form id="of" class="form">
+<h2 id="dtitle"></h2>
+<p id="dnote" class="muted"></p>
+<label>Quantity<input name="quantity" type="number" min="1" required></label>
+<label>Link or details<input name="link" required maxlength="500" placeholder="Paste the link or details for this order"></label>
+<p>Total: <strong id="cost"></strong></p>
+<div class="row"><button class="btn" type="submit">Place order</button><button class="btn alt" type="button" id="cancel">Cancel</button></div>
+</form>
+</dialog>
+</main>
+<footer class="foot">Payments by M-Pesa. Need help? Open a ticket from the Support page.</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

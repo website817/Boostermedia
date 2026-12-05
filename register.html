@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign up | Hezron Panel</title>
+<meta name="description" content="Create your account.">
+<meta name="theme-color" content="#12201a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="register" data-auth="none">
+<header id="nav" class="nav"></header>
+<div id="banner" class="banner" hidden></div>
+<main class="wrap">
+<h1>Create your account</h1>
+<form id="f" class="card form">
+<label>Full name<input name="name" autocomplete="name" required minlength="2"></label>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<label>M-Pesa phone (optional)<input name="phone" type="tel" autocomplete="tel" placeholder="0712345678"></label>
+<label>Password (8+ characters)<input name="password" type="password" autocomplete="new-password" required minlength="8"></label>
+<button class="btn" type="submit">Sign up</button>
+<p class="muted">Already registered? <a href="login.html">Log in</a></p>
+</form>
+</main>
+<footer class="foot">Payments by M-Pesa. Need help? Open a ticket from the Support page.</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

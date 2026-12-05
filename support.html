@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support | Hezron Panel</title>
+<meta name="description" content="Contact support.">
+<meta name="theme-color" content="#12201a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="support" data-auth="user">
+<header id="nav" class="nav"></header>
+<div id="banner" class="banner" hidden></div>
+<main class="wrap">
+<h1>Support</h1>
+<div class="stack">
+<form id="f" class="card form">
+<label>Subject<input name="subject" required minlength="3" maxlength="120"></label>
+<label>Message<textarea name="message" required minlength="5" maxlength="2000"></textarea></label>
+<button class="btn" type="submit">Send ticket</button>
+</form>
+<section class="stack"><h2>Your tickets</h2><div id="list" class="stack"></div></section>
+</div>
+</main>
+<footer class="foot">Payments by M-Pesa. Need help? Open a ticket from the Support page.</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
