@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>HEZRON WIFI CONNECT</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Upload to the router as hotspot/login.html (exact name). Edit PORTAL below. -->
+<script>
+  var PORTAL = "https://REPLACE-WITH-YOUR-RENDER-HOSTNAME/portal.html";
+  var login = "$(link-login-only)";
+  var dst = "$(link-orig)";
+  // If the router did not substitute the variables, skip them instead of sending junk.
+  var q = [];
+  if (login.indexOf("$(") !== 0) q.push("login=" + encodeURIComponent(login));
+  if (dst.indexOf("$(") !== 0) q.push("dst=" + encodeURIComponent(dst));
+  location.replace(PORTAL + (q.length ? "?" + q.join("&") : ""));
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://REPLACE-WITH-YOUR-RENDER-HOSTNAME/portal.html"></noscript>
+</head><body>Redirecting…</body></html>
